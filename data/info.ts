@@ -51,6 +51,17 @@ export const info = {
 
       experience: [
         {
+        company: "Onix Networking",
+        role: "Presales Analytics & Solutioning Intern",
+        date: "October 2026 – Present",
+        location: "Princeton, NJ",
+        bullets: [
+          "Developed strategic RFP presentations, governance roadmaps, and SOW workstream plans focused on data governance, scorecard adoption, and cloud data modernization",
+          "Built hands-on fluency in Google Cloud data governance, covering BigQuery fine-grained access control, classification taxonomies and policy tags, dynamic data masking, and IAM role enforcement (roles/datacatalog.categoryFineGrainedReader).",
+          "Partnered with solution architects and presales leads to translate discovery insights into structured proposals and client-ready deliverables. ",
+        ],
+      },
+        {
           company: "Accenture",
           role: "Analyst, Custom Software Engineering",
           date: "May 2021 – Jun 2023",
