@@ -76,11 +76,40 @@ export const info = {
       ],
 
       skills: {
-        "Languages": ["Python", "SQL", "R"],
-        "Machine Learning & AI": ['Predictive Modeling', 'NLP', 'LLMs', 'Sparse Autoencoders', 'LoRA', 'Agentic AI', 'Mechanistic Interpretability', 'Causal Inference', 'Feature Engineering'],
-        "Data Analysis & Visualization": ['Tableau', 'Power BI', 'Pandas', 'EDA', 'Data Wrangling', 'Data Pipeline Development', 'ETL/ELT'],
-        "Databases & Platforms" : ['PostgreSQL', 'MySQL', 'Snowflake', 'Streamlit', 'Google Colab', 'ServiceNow', 'Git', 'VS Code'],
-        'Frameworks & Tools': ['FastAPI', 'Next.js', 'Docker', 'Hugging Face', 'SQLAlchemy']
+        "Languages and Querying": ["Python", "SQL", "R"],
+        "Machine Learning and AI": [
+            "Predictive Modeling",
+            "NLP",
+            "AI and LLMs",
+            "Causal Inference",
+            "Feature Engineering",
+        ],
+        "Data Analysis and Visualization": [
+            "Pandas",
+            "Exploratory Data Analysis (EDA)",
+            "Data Cleaning",
+            "Data Wrangling",
+            "Data Visualization",
+            "ETL",
+        ],
+        "Data Governance and Security": [
+            "Fine-Grained Access Control",
+            "Policy Tags",
+            "Dynamic Data Masking",
+            "IAM",
+            "Metadata & Lineage Governance",
+        ],
+        "Databases and Platforms": [
+            "Google Cloud (BigQuery, Dataplex)",
+            "Snowflake",
+            "PostgreSQL",
+            "MySQL",
+            "Streamlit",
+            "Google Colab",
+            "ServiceNow",
+            "Git",
+            "VS Code",
+        ],
       },
 
       projects: [
